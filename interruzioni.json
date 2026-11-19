@@ -6,5 +6,13 @@
     "utenti": 3,
     "lat": 45.982118,
     "lng": 10.670585
+  },
+  {
+    "zona": "località Cap",
+    "tipo": "interruzione programmata",
+    "ripristino": "25.11.2026 dalle ore 10:00 alle ore 12:30",
+    "utenti": 8,
+    "lat": 46.005418,
+    "lng": 10.652653
   }
 ]
