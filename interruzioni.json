@@ -14,5 +14,13 @@
     "utenti": 8,
     "lat": 46.005418,
     "lng": 10.652653
+  },
+  {
+    "zona": "Via L. Trentina, 7 e 9",
+    "tipo": "interruzione programmata",
+    "ripristino": "03.12.2026 dalle ore 08.00 alle ore 12.30",
+    "utenti": 3,
+    "lat": 46.035889,
+    "lng": 10.729351
   }
 ]
